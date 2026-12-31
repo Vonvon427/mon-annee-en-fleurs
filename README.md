@@ -16,6 +16,3 @@ Settings > Pages > Deploy from a branch > `main` / root.
 Crée une clé sur aistudio.google.com/apikey et colle-la dans l'appli (Mon coach > Ma clé Gemini).
 Elle reste sur l'appareil. Ne la mets jamais dans ce dépôt.
 
-## Google Agenda (optionnel)
-
-Activer « Google Calendar API » dans la console Google Cloud du projet Firebase. Le planner demande un accès en lecture seule, depuis la page « Emploi du temps ». Les événements lus sont copiés dans l'espace privé de la personne connectée.
